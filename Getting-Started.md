@@ -1,7 +1,7 @@
 # Getting Started
 
 ## Prerequisites
-- **Java JDK:** Version 8 or above.
+- **Java JDK:** _Version 8 or above_.
 - **Eclipse IDE:** (Or any preferred Java IDE.)
 - **Git:** To clone and manage the repository.
 
